@@ -1,17 +1,7 @@
-# Yash Kamble: portfolio
+# Yash Kamble: 3D portfolio
 
-Plain HTML, CSS and JavaScript. No build step.
+HTML, CSS, JavaScript and Three.js (bundled in `vendor/`). No build step.
 
 Preview: `python3 -m http.server 8000`, then open http://localhost:8000
 
-## Deploy to GitHub Pages
-```bash
-git clone https://github.com/anwenx/yash-kamble-portfolio.git
-cd yash-kamble-portfolio
-git rm -q index.js                      # old script, replaced by script.js
-unzip -o ~/Downloads/yash-portfolio.zip -d .
-git add -A
-git commit -m "Redesign portfolio with 3D black and violet theme"
-git push
-```
-Pages redeploys in a minute or two. Hard refresh with Ctrl+Shift+R.
+Edit text in `index.html`. Each `data-model="..."` picks the 3D model in `script.js`.
