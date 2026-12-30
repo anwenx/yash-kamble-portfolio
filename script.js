@@ -190,6 +190,7 @@ progress();
     draw(0);
   }
   function draw(ms) {
+    if (document.body.classList.contains('clean')) return;
     const t = still ? 0 : ms / 1000, target = progress();
     p += (target - p) * (still ? 1 : .08);
     const i = Math.min(Math.floor(p), skies.length - 2);
